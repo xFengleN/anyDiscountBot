@@ -1,0 +1,18 @@
+{
+  "ntfy_topic": "lin_discount_bot",
+  "check_interval_minutes": 30,
+  "heartbeat_interval_minutes": 60,
+  "summary_hours": [8, 20],
+  "min_discount_percent": 5,
+  "quiet_mode": false,
+  "log_enabled": true,
+  "log_dir": "./logs",
+  "links": [
+    {
+      "url": "https://www.example.com/product/123",
+      "label": "Example Product",
+      "original_price": 99.99,
+      "min_discount_percent": null
+    }
+  ]
+}
